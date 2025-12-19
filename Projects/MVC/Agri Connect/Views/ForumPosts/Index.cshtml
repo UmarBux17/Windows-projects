@@ -1,0 +1,55 @@
+﻿@model IEnumerable<Agri_Connect.Models.ForumPost>
+
+@{
+    ViewData["Title"] = "Agri Connect Forum";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Forum</h1>
+<div class="SearchForm">
+    <form asp-area="" asp-controller="ForumPosts" asp-action="Search">
+
+            <input name="SearchText" class="form-control" style="border:black solid thin;" />
+       
+       
+            <input type="submit" value="Search" class="btn btn-success" />
+    </form>
+</div>
+
+<p>
+    <a asp-action="Create">Post A Message</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PostTopic)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PostMessage)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PostDate)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.PostTopic)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PostMessage)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PostDate)
+            </td>
+            <td>
+                
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

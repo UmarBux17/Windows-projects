@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Agri_Connect.Models.Product>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Agri Market</h1>
+<div class="SearchForm">
+    <form asp-controller="Products"  asp-action="Search">
+
+        <input name="SearchText" class="form-control" style="border:black solid thin;" />
+
+
+        <input type="submit" value="Search" class="btn btn-success" />
+    </form>
+</div>
+<p>
+    <a asp-action="Create">Sell your product</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductPrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProductOwner)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProductName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProductDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProductDate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProductPrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProductOwner)
+            </td>
+            <td>
+                <a asp-action="Details" asp-route-id="@item.ProductId">Details</a>
+                
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,91 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem limegreen;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+a{
+    color:forestgreen;
+    text-decoration:none;
+
+}
+
+a:hover{
+    color:limegreen;
+}
+
+footer{
+
+    height:1.8rem;
+    position:absolute;
+    bottom:0%;
+}
+
+.CardArea{
+    margin-top:5vh;
+    width:80vw;
+    display:inline-flex;
+    justify-content:center;
+    gap: 2%;
+}
+
+.SearchForm{
+    width:50vw;
+    position:absolute;
+    top:12%;
+    right:15%;
+    display:inline-flex;
+    justify-content:end;
+    .control-form{
+                     margin: .5rem 0 .5rem 0;
+                 }
+                 .btn{
+                     margin:.5rem 0 .5rem 0;
+                     width:5vw;
+                     position:absolute;
+                     right:35%;
+                     top:-20%;
+                 }
+}
+.ImageArea{
+    height:50vh;
+    position:absolute;
+    right:15%;
+    top:30%;
+    img{
+           height:100%;
+       }
+}
+.btn {
+    background-color: forestgreen;
+    border: forestgreen;
+    margin-bottom: 3vh;
+}
+.btn:hover{
+    background-color:limegreen;
+}
+.btn:active{
+    background-color:limegreen;
+}
+
+.nav-link:hover{
+    text-decoration:underline;
+    color:forestgreen;
+}

@@ -1,0 +1,54 @@
+﻿@model IEnumerable<Agri_Connect.Models.Project>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Post A Project</h1>
+<div class="SearchForm">
+    <form asp-controller="Projects" asp-action="Search">
+
+        <input name="SearchText" class="form-control" style="border:black solid thin;" />
+
+
+        <input type="submit" value="Search" class="btn btn-success" />
+    </form>
+</div>
+<p>
+    <a asp-action="Create">New Project</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ProjectName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProjectDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ProjectOwner)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProjectName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProjectDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProjectOwner)
+            </td>
+            <td>
+                <a asp-action="Details" asp-route-id="@item.ProjectId">Details</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

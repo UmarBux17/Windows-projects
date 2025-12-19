@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4" style="color:forestgreen; font-weight:500;">Welcome to Agri Connect</h1>
+    </div>
+<div class="container-lg CardArea">
+    <div class="card" style="width: 18rem;">
+        <img src="~/Assets/undraw_people_re_8spw.svg" class="card-img-top" alt="..." style="height:30vh;">
+        <div class="card-body">
+            <h5 class="card-title">Message Board</h5>
+            <p class="card-text">Discuss, debate and corroborate with fellow enthusiasts.</p>
+            <a class="btn btn-success" asp-area="" asp-controller="ForumPosts" asp-action="Index">Chat</a>
+        </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+        <img src="~/Assets/undraw_empty_cart_co35.svg" class="card-img-top" alt="..." style="height:30vh;">
+        <div class="card-body">
+            <h5 class="card-title">Marketplace</h5>
+            <p class="card-text">One stop shop for your farming and energy needs.</p>
+            <a class="btn btn-success" asp-area="" asp-controller="Products" asp-action="Index">Buy</a>
+        </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+        <img src="~/Assets/undraw_wind_turbine_x-2-k4.svg" class="card-img-top" alt="..." style="height:30vh;">
+        <div class="card-body">
+            <h5 class="card-title">Projects</h5>
+            <p class="card-text">Join in and help make future projects to improve the agriculture and green energy landscape.</p>
+            <a class="btn btn-success" asp-area="" asp-controller="Projects" asp-action="Index">Collaborate</a>
+        </div>
+    </div>
+</div>
