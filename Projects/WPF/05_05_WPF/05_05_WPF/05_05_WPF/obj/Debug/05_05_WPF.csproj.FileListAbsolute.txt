@@ -1,0 +1,30 @@
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.AssemblyReference.cache
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\App.g.cs
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF_MarkupCompile.cache
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.exe.config
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.exe
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.pdb
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\MainWindow.g.cs
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF_MarkupCompile.lref
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\MainWindow.baml
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.g.resources
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\_05_05_WPF.Properties.Resources.resources
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.GenerateResource.cache
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.CoreCompileInputs.cache
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.exe
+C:\Users\myend\source\repos\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.pdb
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.exe.config
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.exe
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\bin\Debug\05_05_WPF.pdb
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.AssemblyReference.cache
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\MainWindow.g.cs
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\App.g.cs
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF_MarkupCompile.cache
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF_MarkupCompile.lref
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\MainWindow.baml
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.g.resources
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\_05_05_WPF.Properties.Resources.resources
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.GenerateResource.cache
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.csproj.CoreCompileInputs.cache
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.exe
+C:\Users\Mr. Fan Man\Desktop\05_05_WPF\05_05_WPF\05_05_WPF\obj\Debug\05_05_WPF.pdb

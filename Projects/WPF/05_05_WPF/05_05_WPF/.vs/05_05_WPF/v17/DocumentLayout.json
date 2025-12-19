@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8DE4C7-713E-4F0E-9344-067509500B12}|05_05_WPF\\05_05_WPF.csproj|c:\\users\\mr. fan man\\desktop\\05_05_wpf\\05_05_wpf\\05_05_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA8DE4C7-713E-4F0E-9344-067509500B12}|05_05_WPF\\05_05_WPF.csproj|solutionrelative:05_05_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8DE4C7-713E-4F0E-9344-067509500B12}|05_05_WPF\\05_05_WPF.csproj|C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\05_05_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8DE4C7-713E-4F0E-9344-067509500B12}|05_05_WPF\\05_05_WPF.csproj|solutionrelative:05_05_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\05_05_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "05_05_WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\05_05_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "05_05_WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2023-06-20T14:19:40.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\05_05_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "05_05_WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mr. Fan Man\\Desktop\\05_05_WPF\\05_05_WPF\\05_05_WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "05_05_WPF\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAhwB0AAAAYAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADjSURBVDhPY0AGretv/t9x7tl/KJd0sOfii/\u002Bimfv\u002Bbzv7lGhDGBlid2Eo1pTkZNiSLsVQWVkJFWFgYGdnZygoKGAwNjZmhAphgt0XnsFd8P79\u002B/9Pnz6F47CwsP/R0dH/z549i2IhE5QGg1P3PzMsTtVgsFTiYvj27RtUFAF\u002B//7N0NfXx4BsCIoBIVoMDOaKnFg1wwDIkAkTJkB5oDBAAnFxcf/b29uhPNygsLCQYdWqVWC9KC748eMHlEU8QDGAHDBqABUMQEkHmZmZ/9\u002B\u002BfQvl4QbCwsIM06dPx50niAcMDADfJl5g9BqhpwAAAABJRU5ErkJggg==",
+              "WhenOpened": "2023-06-19T10:02:37.458Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
